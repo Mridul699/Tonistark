@@ -1,7 +1,7 @@
 import sys
 from datetime import datetime, timezone
 from modules.cat1_core_recon import run_cat1
-from modules.cat2_network_recon import run_cat2
+from modules.cat2_network_recon import run_cat2    
 from modules.cat3_blue_team import run_cat3
 from modules.cat4_forensics_codec import run_cat4
 from modules.cat5_threat_intel import run_cat5
