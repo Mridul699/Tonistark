@@ -23,7 +23,7 @@ pkg update -y && pkg upgrade -y && pkg install git python nmap whois -y
 
 ### Step 2: Repository Clone Karein Aur Folder Kholein
 ```bash
-git clone [https://github.com/Mridul699/Tonistark.git](https://github.com/Mridul699/Tonistark.git) && cd Tonistark
+git clone https://github.com/Mridul699/Tonistark.git && cd Tonistark
 ```
 
 ### Step 3: Python Dependencies Install Karein
