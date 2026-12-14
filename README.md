@@ -51,7 +51,7 @@ pip install -r requirements.txt
 
 ```bash
 sudo apt update && sudo apt install -y git python3 python3-pip nmap whois
-git clone [https://github.com/Mridul699/Tonistark.git](https://github.com/Mridul699/Tonistark.git) && cd Tonistark
+git clone https://github.com/Mridul699/Tonistark.git && cd Tonistark
 pip3 install -r requirements.txt
 python3 main.py scanme.nmap.org
 ```
